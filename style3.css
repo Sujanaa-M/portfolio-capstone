@@ -1,0 +1,33 @@
+p {
+    color: mistyrose;
+    background-color: dimgray;
+}
+
+body {
+    background-color: lightgray;
+}
+
+h1 {
+    color: dimgray;
+}
+
+.hackathons{
+    color:palevioletred;
+}
+
+.personal-projects{
+    color:plum;
+}
+
+a{
+    color: midnightblue;
+}
+
+a:hover, .hackathons {
+    color: palevioletred;
+
+}
+
+a:hover, .personal-projects {
+    color: plum;
+}
