@@ -1,14 +1,14 @@
 p {
-    color: mistyrose;
-    background-color: dimgray;
-}
-
-body {
+    color: mediumvioletred;
     background-color: lightgray;
 }
 
+body {
+    background-color: dimgray;
+}
+
 h1 {
-    color: dimgray;
+    color: black;
 }
 
 .hackathons{
@@ -23,7 +23,7 @@ a{
     color: midnightblue;
 }
 
-a:hover, .hackathons {
+a:hover.hackathons {
     color: palevioletred;
 
 }
