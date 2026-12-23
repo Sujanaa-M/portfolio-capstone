@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sujana Mamidisetty</title>
     <style>
-        h1{
-            color: palevioletred;
+        body{
             background-color: lemonchiffon;
         }
 
-        h2{
-            color: palevioletred;
+        h1{
+            color: darksalmon;
             background-color: lemonchiffon;
+            text-align: center;
+        }
+
+        h2{
+            color: salmon;
         }
 
         h3{
@@ -27,94 +31,189 @@
             color: gray;
         }
 
+        .text {
+            background-color: floralwhite;
+        }
+
         ul{
             color: gray;
         }
 
-        a{
-            color: darksalmon;
+        .link {
+            background-color: darkSalmon; 
+            border: none; 
+            color: white; 
+            padding: 10px 20px; 
+            text-align: center; 
+            text-decoration: none; 
+            display: inline-block; 
+            font-size: 17px; margin: 2px 2px; 
+            cursor: pointer;
         }
+
+        .navbar {
+            /*base requirement*/
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            /* fixed position */
+            position: fixed;
+            top: 0;
+            width: 100%;
+            /*color*/
+            display: flex;
+            background-color: lightsalmon;
+        }
+
+        .navbar li {
+            /*base requirement*/
+            display: inline;
+            /*spacing*/
+            padding: 10px 12px;
+            /*border*/
+            border-right: 1px solid white;
+        }
+       
+        .navbar li:last-child {
+            border-right: none;
+        }
+
+        .navbar li a {
+            /*base requirement*/
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 7px 10px;
+            text-decoration: none;
+            border-color: white;
+        }
+
+        .navbar li a:hover {
+            background-color: salmon;
+        }
+
+        a{
+            color: palevioletred;
+        }
+
+        a:hover{
+            color: mediumvioletred;
+        }
+
     </style>
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
 </head>
 <body>
+
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="Projects.html">Projects</a></li>
+    </ul>
+
+<br><br>
+
     <h1>Sujana Mamidisetty</h1>
 
 <hr>
 
-<h2>About Me</h2>
-<p>Hello! My name is Sujana Mamidisetty. I am second year computer science student at the University of Texas at Austin. <br>
-My interests include software development, cybersecurity, and embedded systems.
-</p>
-<br>
-
+<div class="subtitle">
+    <h2>About Me</h2>
+</div>
+<div class="text">
+    <br>
+    <p>Hello! My name is Sujana Mamidisetty. I am second year computer science student at the University of Texas at Austin. <br>
+    My interests include software development, cybersecurity, and embedded systems.
+    </p>
+    <br>
+</div>
 <h2>Education</h2>
 <h3>University of Texas at Austin</h3>
-<p>
-Bachelor of Science in Computer Science <br>
-Expected Graduation: May 2028 <br>
-Minor: Statistics & Data Science <br>
-</p>
 
-<p>Relevant Coursework: <br>
-<ul>
-  <li>Discrete Math (CS311)</li>
-  <li>Computer Architecture and Organization (CS429)</li>
-  <li>Principles of Computer Systems (CS 439)</li>
-  <li>Ethical Hacking (CS 378)</li>
-  <li>Introduction to Statistics (SDS 320E)</li>
-  <li>Introduction to Data Science (SDS 322E)</li>
-</ul>
-<a href="Education.html">Click here for more details on education</a>
-</p>
+<div class="text">
+    <br>
+    <p>
+        Bachelor of Science in Computer Science <br>
+        Expected Graduation: May 2028 <br>
+        Minor: Statistics & Data Science <br>
+    </p>
+
+    <p>Relevant Coursework: <br>
+        <ul>
+        <li>Discrete Math (CS311)</li>
+        <li>Computer Architecture and Organization (CS429)</li>
+        <li>Principles of Computer Systems (CS 439)</li>
+        <li>Ethical Hacking (CS 378)</li>
+        <li>Introduction to Statistics (SDS 320E)</li>
+        <li>Introduction to Data Science (SDS 322E)</li>
+        </ul>
+    </p>
+    <br>
+    <a href="Education.html" class="link">Click here for more details on education</a>
+    <br><br>
+</div>
 
 <br>
 
 <h2>Skills</h2>
-<ul>
-    <li>Programming Languages: Java, C++, Python, C#, R</li>
-    <li>Web Development: HTML, CSS, JavaScript</li>
-    <li>Database Management: SQL</li>
-    <li>Operating Systems: Windows, Linux (Putty, Command Prompt, Windows Powershell)</li>
-    <li>Development Tools: VS, Juypter Notebook, Cursor, Antigravity</li>
-    <li>Technologies: Wireshark, Git</li>
-    <li>Analytics: R Studio, MATLAB</li>
-</ul>
-<h3>Languages</h3>
-<p>English (Native), Telugu (Advanced), Spanish (Conversational)</p>
 
-<br>
+<div class="text">
+    <br>
+    <ul>
+        <li>Programming Languages: Java, C++, Python, C#, R</li>
+        <li>Web Development: HTML, CSS, JavaScript</li>
+        <li>Database Management: SQL</li>
+        <li>Operating Systems: Windows, Linux (Putty, Command Prompt, Windows Powershell)</li>
+        <li>Development Tools: VS, Juypter Notebook, Cursor, Antigravity</li>
+        <li>Technologies: Wireshark, Git</li>
+        <li>Analytics: R Studio, MATLAB</li>
+    </ul>
+    <h3>Languages</h3>
+    <p>English (Native), Telugu (Advanced), Spanish (Conversational)</p>
+
+    <br>
+</div>
 
 <h2>Experience</h2>
-<h3>Previous Internship:</h3>
-<h4>Power Systems Engineering Intern @ Hitachi Energy</h4>
-<ul>
-    <li>Engineered automation software (in C# and Python) to streamline test procedures, a critical step in benchmarking product value</li>
-    <li>Bridged my computer science background to the unfamiliar environment of the energy industry after quickly becoming fluent in navigating their distributed systems</li>
-    <li>Collaborated with power system experts to gain domain knowledge in power grid automation</li>
-</ul>
+<div class="text">
+    <br>
+    <h3>Previous Internship:</h3>
+    <h4>Power Systems Engineering Intern @ Hitachi Energy</h4>
+    <ul>
+        <li>Engineered automation software (in C# and Python) to streamline test procedures, a critical step in benchmarking product value</li>
+        <li>Bridged my computer science background to the unfamiliar environment of the energy industry after quickly becoming fluent in navigating their distributed systems</li>
+        <li>Collaborated with power system experts to gain domain knowledge in power grid automation</li>
+    </ul>
 
-<h3>Programs:</h3>
-<h4>Mentee @ DELL STEM Aspire Program</h4>
-<ul>
-    <li>Selected as 1 of 58 students to participate in STEM Aspire, an immersive 4-month program designed to accelerate STEM career readiness</li>
-    <li>Engaged in personalized 1:1 mentorship and career coaching with technology professionals</li>
-    <li>Strengthen technical knowledge and professional competencies through projects, workshops, networking, and exposure to emerging digital trends</li>
-</ul>
-<a href="Experience.html">Click here for more details on experience</a>
+    <h3>Programs:</h3>
+    <h4>Mentee @ DELL STEM Aspire Program</h4>
+    <ul>
+        <li>Selected as 1 of 58 students to participate in STEM Aspire, an immersive 4-month program designed to accelerate STEM career readiness</li>
+        <li>Engaged in personalized 1:1 mentorship and career coaching with technology professionals</li>
+        <li>Strengthen technical knowledge and professional competencies through projects, workshops, networking, and exposure to emerging digital trends</li>
+    </ul>
+    <a href="Experience.html" class="link">Click here for more details on experience</a>
 
-<br><br><Br>
-<h2>Projects</h2>
-<h3>Previous Hackathon:</h3>
-<h4>Big Bad Bot @ HackTX 2026</h4>
-<p> Big Bad Bot.
+    <br><br>
+</div>
 
-An online multiplayer game where after being placed in a chatroom with your friends, you have to deduce who the disguised AI bot is. Beware, with every round, it learns your speech and mimics your style. 
-<br><br>Play now at <a href="botde.tech">botde.tech</a>
-<br>Read more on my <a href="https://lnkd.in/p/gb9BQsMs">LinkedIn Post</a>
-<br><br>
-<a href="Projects.html">Click here for more details on projects</a>
-</p>
 <br>
+<h2>Projects</h2>
+<div class="text">
+    <br>
+    <h3>Previous Hackathon:</h3>
+    <h4>Big Bad Bot @ HackTX 2026</h4>
+    <p> Big Bad Bot.
+
+    An online multiplayer game where after being placed in a chatroom with your friends, you have to deduce who the disguised AI bot is. Beware, with every round, it learns your speech and mimics your style. 
+    <br><br>Play now at <a href="botde.tech">botde.tech</a>
+    <br>Read more on my <a href="https://lnkd.in/p/gb9BQsMs">LinkedIn Post</a>
+    <br><br>
+    <a href="Projects.html" class="link">Click here for more details on projects</a>
+    </p>
+    <br>
+</div>
 
 <h2>Certifications</h2>
 

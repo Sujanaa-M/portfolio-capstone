@@ -19,6 +19,11 @@ Created a basic outline by translating the main points I wanted to include from 
 Styled the outline using basic CSS, refreshing my knowledge on how to implement internal, external, and inline css.
 
 **Day 3:**
-> December 21-present, 2026 - Bootstrap
+> December 21, 2026 - Bootstrap
 
 Relearned how to utilize bootstrap for faster css development and enhancement of website style. See in Experience Page.
+
+**Day 4:**
+> December 22, 2026 - Graphic Design
+
+Enhancing home page css and html elements to prepare for publishing of website. Added navigation bar and div tags for organization and padding. 
