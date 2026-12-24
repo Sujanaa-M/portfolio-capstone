@@ -63,6 +63,8 @@
             /*color*/
             display: flex;
             background-color: lightsalmon;
+            
+            left: 0px;
         }
 
         .navbar li {
@@ -100,6 +102,34 @@
             color: mediumvioletred;
         }
 
+        .flexx{
+            display: flex;
+            padding: 10px;
+            gap: 50px;
+            justify-content: center;
+        }
+
+        .box{
+            padding: 10px;
+            flex: 1;
+            align-self: auto;
+        }
+
+        img{
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            border: 8px solid floralwhite;
+            max-width:100%;
+            max-height:100%;
+        }
+
+        hr{
+            border: none;
+            height: 2px;
+            background-color: darksalmon;
+        }
+
     </style>
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
 </head>
@@ -117,17 +147,29 @@
     <h1>Sujana Mamidisetty</h1>
 
 <hr>
-
+<br>
 <div class="subtitle">
-    <h2>About Me</h2>
+    <h2 style="text-indent: 2em;">About Me</h2>
 </div>
-<div class="text">
-    <br>
-    <p>Hello! My name is Sujana Mamidisetty. I am second year computer science student at the University of Texas at Austin. <br>
-    My interests include software development, cybersecurity, and embedded systems.
-    </p>
-    <br>
+
+<div class="flexx">
+    <div class="text box" style="margin-left: 60px;">
+        <br>
+        <p>Hello! <br> <br>
+            My name is Sujana Mamidisetty. I am second year computer science student at the University of Texas at Austin. My interests include software development, cybersecurity, and embedded systems. <br> <br>
+            Welcome to my personal website (work in progress) which not only is a visual showcase of my resume, but in itself a demonstration of my coding skills. I built the entire website from scratch without the use of AI,  utilizing Mozilla Developer Network and W3 schools for documentation. <br> <br>
+            Current state as of 12/23/2026: <br>
+            Homepage demonstrates the idea for the final look of the website
+            Education shows the intial HTML + CSS draft <br>
+            Experience shows my attempt at relearning how to use bootstrap <br>
+        </p>
+        <br>
+    </div>
+    <div class="box" style="margin-right: 50px;">
+        <img src="/images/rose.JPEG" alt="photo of Sujana Mamidisetty" style="height: 400px;">
+    </div>
 </div>
+
 <h2>Education</h2>
 <h3>University of Texas at Austin</h3>
 
@@ -216,7 +258,19 @@
 </div>
 
 <h2>Certifications</h2>
+<div class="text">
+    <br>
+    <h3>IBM SkillsBuild Digital Credentials</h3>
+    <h4>Agile Explorer</h4>
+    <p> 
+    Learnt the foundational concepts behind Agile, values and practices that enhance the way people work.
+    <br><br>Find all my badges at <a href="https://www.credly.com/users/sujana-mamidisetty">credly.com</a>
+    <br><br>
+    </p>
 
+    <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="217a3c03-e324-4617-8aa2-498ecbedd208" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+    <br>
+</div>
 
 </body>
 </html>
