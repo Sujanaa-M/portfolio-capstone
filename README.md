@@ -2,7 +2,7 @@
 
 Hello! Welcome to my personal website which not only is a visual showcase of my resume, but in itself a demonstration of my coding skills. I built the entire website from scratch without the use of AI,  utilizing Mozilla Developer Network and W3 schools for documentation. 
 
-Check out the website here: ____
+Check out the website here: [My Portfolio](https://sujanaa-m.github.io/portfolio-capstone/index.html)
 
 Below is an overview of the build timeline.
 
