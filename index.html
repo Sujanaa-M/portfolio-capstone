@@ -7,12 +7,15 @@
     <style>
         body{
             background-color: lemonchiffon;
+            margin: 0;
+            padding: 0;
         }
 
         h1{
             color: darksalmon;
             background-color: lemonchiffon;
             text-align: center;
+            padding-top: 10px;
         }
 
         h2{
@@ -21,14 +24,20 @@
 
         h3{
             color:lightcoral;
+            padding-left: 30px;
+            padding-right: 30px;
         }
 
         h4{
             color:lightcoral;
+            padding-left: 30px;
+            padding-right: 30px;
         }
 
         p{
             color: gray;
+            padding-left: 30px;
+            padding-right: 30px;
         }
 
         .text {
@@ -129,6 +138,32 @@
             height: 2px;
             background-color: darksalmon;
         }
+        
+        .trial{
+            left: 0;
+        }
+
+        .break{
+            height: 120px;
+            background-color: lightslategray;
+        }
+
+        p.box{
+            color: floralwhite;
+        }
+
+        footer {
+            background-color: lightslategray;
+            padding: 3px;
+        }
+
+        footer p{
+            color: floralwhite;
+        }
+
+        footer a{
+            color: lightsalmon;
+        }
 
     </style>
     <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
@@ -155,11 +190,11 @@
 <div class="flexx">
     <div class="text box" style="margin-left: 60px;">
         <br>
-        <p>Hello! <br> <br>
+        <p style="padding-left: 30px;padding-right: 30px;">Hello! <br> <br>
             My name is Sujana Mamidisetty. I am second year computer science student at the University of Texas at Austin. My interests include software development, cybersecurity, and embedded systems. <br> <br>
             Welcome to my personal website (work in progress) which not only is a visual showcase of my resume, but in itself a demonstration of my coding skills. I built the entire website from scratch without the use of AI,  utilizing Mozilla Developer Network and W3 schools for documentation. <br> <br>
             Current state as of 12/23/2026: <br>
-            Homepage demonstrates the idea for the final look of the website
+            Homepage demonstrates the idea for the final look of the website <br>
             Education shows the intial HTML + CSS draft <br>
             Experience shows my attempt at relearning how to use bootstrap <br>
         </p>
@@ -170,107 +205,149 @@
     </div>
 </div>
 
-<h2>Education</h2>
-<h3>University of Texas at Austin</h3>
-
-<div class="text">
+<br><br><hr>
+<div style="background-color: lightslategrey; margin: 0; text-align: center;">
     <br>
-    <p>
-        Bachelor of Science in Computer Science <br>
-        Expected Graduation: May 2028 <br>
-        Minor: Statistics & Data Science <br>
-    </p>
+    <h2 style="color: white; text-align: center;">Currently Working On:</h2>
+    <div class="flexx">
+        <p class="box">
+            Portfolio Website:<br>
+            Relearning HTML, CSS, and JS to visualize my academic achievement and career development
+        </p>
+        <p class="box">
+            WiSTEM Externship<br>
+            The UT Austin Women in STEM (WiSTEM) Externship: Artificial Intelligence & Semiconductors
+        </p>
+        <p class="box">
+            Arduino<br>
+            Recieved a free Arduino Uno Q from HackTX so learning how to create projects with Arduino Sketches and Python
+            <br><br>
+        </p>
+    </div>
+</div>
+<hr>
 
-    <p>Relevant Coursework: <br>
+
+<div class="flexx">
+    <div class="box">
+        <h2>Education</h2>
+
+        <div class="text">
+            <h3 style="padding-top: 30px;">University of Texas at Austin</h3>
+            <p>
+                Bachelor of Science in Computer Science <br>
+                Expected Graduation: May 2028 <br>
+                Minor: Statistics & Data Science <br>
+            </p>
+
+            <p>Relevant Coursework: <br>
+                <ul>
+                <li>Discrete Math (CS311)</li>
+                <li>Computer Architecture and Organization (CS429)</li>
+                <li>Principles of Computer Systems (CS 439)</li>
+                <li>Ethical Hacking (CS 378)</li>
+                <li>Introduction to Statistics (SDS 320E)</li>
+                <li>Introduction to Data Science (SDS 322E)</li>
+                </ul>
+                <br>
+            </p>
+            <p style="padding-bottom: 30px;">
+                <a href="Education.html" class="link">Click here for more details on education</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>Skills</h2>
+
+        <div class="text">
+            <ul style="padding-top: 30px;">
+                <li>Programming Languages: Java, C++, Python, C#, R</li>
+                <li>Web Development: HTML, CSS, JavaScript</li>
+                <li>Database Management: SQL</li>
+                <li>Operating Systems: Windows, Linux (Putty, Command Prompt, Windows Powershell)</li>
+                <li>Development Tools: VS, Juypter Notebook, Cursor, Antigravity</li>
+                <li>Technologies: Wireshark, Git</li>
+                <li>Analytics: R Studio, MATLAB</li>
+            </ul>
+            <h3>Languages</h3>
+            <p style="padding-bottom: 30px;">English (Native), Telugu (Advanced), Spanish (Conversational)</p>
+        </div>
+    </div>
+</div>
+
+<br>
+
+<h2 style="text-indent: 1em;">Experience</h2>
+<div class="text">
+    <h3 style="padding-top: 30px;">Previous Internship:</h3>
+    <h4>Power Systems Engineering Intern @ Hitachi Energy</h4>
+    <p>
         <ul>
-        <li>Discrete Math (CS311)</li>
-        <li>Computer Architecture and Organization (CS429)</li>
-        <li>Principles of Computer Systems (CS 439)</li>
-        <li>Ethical Hacking (CS 378)</li>
-        <li>Introduction to Statistics (SDS 320E)</li>
-        <li>Introduction to Data Science (SDS 322E)</li>
+            <li>Engineered automation software (in C# and Python) to streamline test procedures, a critical step in benchmarking product value</li>
+            <li>Bridged my computer science background to the unfamiliar environment of the energy industry after quickly becoming fluent in navigating their distributed systems</li>
+            <li>Collaborated with power system experts to gain domain knowledge in power grid automation</li>
         </ul>
     </p>
-    <br>
-    <a href="Education.html" class="link">Click here for more details on education</a>
-    <br><br>
+    <p>
+        <h3>Programs:</h3>
+        <h4>Mentee @ DELL STEM Aspire Program</h4>
+        <ul>
+            <li>Selected as 1 of 58 students to participate in STEM Aspire, an immersive 4-month program designed to accelerate STEM career readiness</li>
+            <li>Engaged in personalized 1:1 mentorship and career coaching with technology professionals</li>
+            <li>Strengthen technical knowledge and professional competencies through projects, workshops, networking, and exposure to emerging digital trends</li>
+        </ul>
+    </p>
+    <p style="padding-bottom: 30px;">
+        <a href="Experience.html" class="link">Click here for more details on experience</a>
+    </p>
 </div>
 
 <br>
+<div class="flexx">
+    <div class="box">
+        <h2>Projects</h2>
+        <div class="text">
+            <h3 style="padding-top: 30px;">Previous Hackathon:</h3>
+            <h4>Big Bad Bot @ HackTX 2026</h4>
+            <p style="padding-bottom: 30px;"> Big Bad Bot.
 
-<h2>Skills</h2>
+            An online multiplayer game where after being placed in a chatroom with your friends, you have to deduce who the disguised AI bot is. Beware, with every round, it learns your speech and mimics your style. 
+            <br><br>Play now at <a href="botde.tech">botde.tech</a>
+            <br>Read more on my <a href="https://lnkd.in/p/gb9BQsMs">LinkedIn Post</a>
+            <br><br>
+            <a href="Projects.html" class="link">Click here for more details on projects</a>
+            </p>
+        </div>
+    </div>
 
-<div class="text">
-    <br>
-    <ul>
-        <li>Programming Languages: Java, C++, Python, C#, R</li>
-        <li>Web Development: HTML, CSS, JavaScript</li>
-        <li>Database Management: SQL</li>
-        <li>Operating Systems: Windows, Linux (Putty, Command Prompt, Windows Powershell)</li>
-        <li>Development Tools: VS, Juypter Notebook, Cursor, Antigravity</li>
-        <li>Technologies: Wireshark, Git</li>
-        <li>Analytics: R Studio, MATLAB</li>
-    </ul>
-    <h3>Languages</h3>
-    <p>English (Native), Telugu (Advanced), Spanish (Conversational)</p>
+    <div>
+        <h2>Certifications</h2>
+        <div class="text">
+            <h3 style="padding-top: 30px;">IBM SkillsBuild Digital Credentials</h3>
+            <h4>Agile Explorer</h4>
+            <p> 
+            Learnt the foundational concepts behind Agile, values and practices that enhance the way people work.
+            <br><br>Find all my badges at <a href="https://www.credly.com/users/sujana-mamidisetty">credly.com</a>
+            <br><br>
+            </p>
 
-    <br>
+            <div style="margin: 0;">
+                <div style="margin-left: 30px;">
+                    <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="217a3c03-e324-4617-8aa2-498ecbedd208" data-share-badge-host="https://www.credly.com" style="text-indent: 2em;"></div>
+                    <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 
-<h2>Experience</h2>
-<div class="text">
-    <br>
-    <h3>Previous Internship:</h3>
-    <h4>Power Systems Engineering Intern @ Hitachi Energy</h4>
-    <ul>
-        <li>Engineered automation software (in C# and Python) to streamline test procedures, a critical step in benchmarking product value</li>
-        <li>Bridged my computer science background to the unfamiliar environment of the energy industry after quickly becoming fluent in navigating their distributed systems</li>
-        <li>Collaborated with power system experts to gain domain knowledge in power grid automation</li>
-    </ul>
-
-    <h3>Programs:</h3>
-    <h4>Mentee @ DELL STEM Aspire Program</h4>
-    <ul>
-        <li>Selected as 1 of 58 students to participate in STEM Aspire, an immersive 4-month program designed to accelerate STEM career readiness</li>
-        <li>Engaged in personalized 1:1 mentorship and career coaching with technology professionals</li>
-        <li>Strengthen technical knowledge and professional competencies through projects, workshops, networking, and exposure to emerging digital trends</li>
-    </ul>
-    <a href="Experience.html" class="link">Click here for more details on experience</a>
-
-    <br><br>
-</div>
-
-<br>
-<h2>Projects</h2>
-<div class="text">
-    <br>
-    <h3>Previous Hackathon:</h3>
-    <h4>Big Bad Bot @ HackTX 2026</h4>
-    <p> Big Bad Bot.
-
-    An online multiplayer game where after being placed in a chatroom with your friends, you have to deduce who the disguised AI bot is. Beware, with every round, it learns your speech and mimics your style. 
-    <br><br>Play now at <a href="botde.tech">botde.tech</a>
-    <br>Read more on my <a href="https://lnkd.in/p/gb9BQsMs">LinkedIn Post</a>
-    <br><br>
-    <a href="Projects.html" class="link">Click here for more details on projects</a>
-    </p>
-    <br>
-</div>
-
-<h2>Certifications</h2>
-<div class="text">
-    <br>
-    <h3>IBM SkillsBuild Digital Credentials</h3>
-    <h4>Agile Explorer</h4>
-    <p> 
-    Learnt the foundational concepts behind Agile, values and practices that enhance the way people work.
-    <br><br>Find all my badges at <a href="https://www.credly.com/users/sujana-mamidisetty">credly.com</a>
-    <br><br>
-    </p>
-
-    <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="217a3c03-e324-4617-8aa2-498ecbedd208" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-    <br>
-</div>
+<br><br>
+<hr>
+<footer>
+  <p>Author: Sujana Mamidisetty</p>
+  <p><a href="www.linkedin.com/in/sujana-mamidisetty-5904972ba">LinkedIn</a></p>
+</footer>
 
 </body>
 </html>

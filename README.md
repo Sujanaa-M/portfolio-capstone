@@ -24,6 +24,6 @@ Styled the outline using basic CSS, refreshing my knowledge on how to implement 
 Relearned how to utilize bootstrap for faster css development and enhancement of website style. See in Experience Page.
 
 **Day 4:**
-> December 22-23, 2026 - Graphic Design
+> December 22-25, 2026 - Graphic Design
 
-Enhancing home page css and html elements to prepare for publishing of website. Added navigation bar and div tags for organization and padding. Included more photos such as profile photo and worked on elements resizing.
+Enhancing home page css and html elements to prepare for publishing of website. Added navigation bar and div tags for organization and padding. Included profile photo and worked on elements' resizing aspects.
